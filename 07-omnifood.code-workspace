@@ -1,0 +1,11 @@
+{
+  "folders": [
+	{
+		"name": "07-omnifood",
+		"path": "../07-omnifood"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "07-omnifood"
+  }
+}
